@@ -1,4 +1,3 @@
-Coding Style Guide
 # Coding Style Guide
 
 This section comprises what should be considered the standard
