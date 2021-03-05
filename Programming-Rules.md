@@ -11,7 +11,6 @@ Every developer must meet these requirements.
 * [Texts in the views](#texts-in-the-views)
 * [Style documents](#style-documents)
 * [Routes](#routes)
-* [Automatic data generation](automatic-data-generation)
 
 ## Controllers
 
