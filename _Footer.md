@@ -1,1 +1,1 @@
-[Codding Style](https://github.com/catomas/JufekTrendy/wiki/Coding-Style-Guide)
+[Codding Style Guide](https://github.com/catomas/JufekTrendy/wiki/Coding-Style-Guide)
