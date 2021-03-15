@@ -1,4 +1,3 @@
-# Programming Rules
 
 This document presents the programming rules for the project, specifying the rules for controllers, models, views, routes, etc.
 
