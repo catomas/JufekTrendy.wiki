@@ -22,7 +22,8 @@ Every developer must meet these requirements.
 
     namespace App\Http\Controllers;
 
-    class NameController extends Controller {
+    class NameController extends Controller
+    {
         // Controller functions
     }
 ?>
@@ -45,7 +46,8 @@ Every developer must meet these requirements.
 
     use Illuminate\Database\Eloquent\Model;
 
-    class ModelName extends Model {
+    class ModelName extends Model
+    {
 
         // Attributes <model's attributes>
         protected $fillable = [...];
@@ -57,7 +59,7 @@ Every developer must meet these requirements.
 
 ### Rules
 
-1) The models must be located in the path ``App``.
+1) The models must be located in the path ``App / Models``.
 2) An attribute comment must be included where it is specified which are the elements of the model.
 3) **All** attributes must have their get and set functions.
 4) To avoid code repetition, it is recommended to validate the data entered by the user in the model as follows:
@@ -70,7 +72,8 @@ Every developer must meet these requirements.
         use Illuminate\Database\Eloquent\Model;
         use Iluminate\Http\Request;
 
-        class ModelName extends Model {
+        class ModelName extends Model 
+         {
 
              // Attributes <model's attributes>
             protected $fillable = ["name", "price"];
