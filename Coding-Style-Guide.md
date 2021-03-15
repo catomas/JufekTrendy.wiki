@@ -1,4 +1,3 @@
-# Coding Style Guide
 
 This section comprises what should be considered the standard
 coding elements that are required for this PHP project in particular. Based on [PSR-1] and [Laravel-Guide].
