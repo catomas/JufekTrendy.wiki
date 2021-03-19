@@ -132,7 +132,7 @@ But ** NEVER ** this way:
 ### Structure
 
 ```php
-Route :: get ('/ index', 'Controller @ index') -> name ("controller.index");
+Route :: get ('/ index',[Controller::class],'index') -> name ("controller.index");
 ```
 
 ### Rules
