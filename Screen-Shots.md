@@ -4,7 +4,7 @@
 
 ## Cart
 
-![Cart](https://github.com/catomas/JufekTrendy/blob/master/images/index_cart.png)
+![Cart](https://github.com/catomas/JufekTrendy/blob/master/images/cart_index.png)
 
 ## Admin List
 
