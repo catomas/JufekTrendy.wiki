@@ -1,14 +1,14 @@
 ## Show ALL Products
 
-![Product](https://github.com/catomas/JufekTrendy/tree/master/images/product_list.png)
+![Product](https://github.com/catomas/JufekTrendy/blob/master/images/product_list.png)
 
 ## Cart
 
-![Cart](https://github.com/catomas/JufekTrendy/tree/master/images/index_cart.png)
+![Cart](https://github.com/catomas/JufekTrendy/blob/master/images/index_cart.png)
 
 ## Admin List
 
-![List](https://github.com/catomas/JufekTrendy/tree/master/images/admin_list.png)
+![List](https://github.com/catomas/JufekTrendy/blob/master/images/admin_list.png)
 
 
 
