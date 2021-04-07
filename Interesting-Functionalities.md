@@ -1,9 +1,10 @@
 ### PDF Generator:
 Controllers/User/OrderController.php
-***
 
 function createPDF
+
 function downloadPDF
+
 Line 142-168
 
 Generate a PDF file with order's information, this functionality is for regular users type where the system will generate a file with .pdf extension in which the user will be able to visualize all the information related to the order he/she has placed, including the total amount paid, the date it was placed, the date the order will be delivered, the status of the order, the payment method used, among other aspects. 
